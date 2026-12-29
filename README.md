@@ -2,6 +2,6 @@
 
 4部のクラブを、若手を育てて1部の頂点へ導くサッカー監督ゲームです。ブラウザで無料で遊べます。
 
-- 遊ぶ：https://yossyyyy1.github.io/pocket-kantoku/
+- 遊ぶ：https://pocketkantoku.github.io/pocket-kantoku/
 - クラブ・選手・リーグはすべて架空です。実在のものとは関係ありません。
 - 集めている情報と止め方は、ゲームのタイトル画面の「クレジットとプライバシー」に書いています。
