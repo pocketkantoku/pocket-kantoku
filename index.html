@@ -1449,7 +1449,6 @@ figure.hc { display: block; background: var(--surface-2); margin: 0; border-radi
 
 .ttl-name { text-align: left; }
 .ttl-name h1 { font-family: var(--font-body); font-weight: 800; line-height: 1.2; font-size: 40px; letter-spacing: .04em; margin: 0; }
-.ttl-name p { margin: 0; color: #c5d2ca; font-size: 14px; }
 
 .ttl-btns { display: grid; gap: 10px; }
 .ttl-btns .btn { min-height: 52px; font-size: 16px; }
@@ -1462,7 +1461,6 @@ figure.hc { display: block; background: var(--surface-2); margin: 0; border-radi
 
 .ttl-foot { display: flex; justify-content: center; gap: 18px; color: var(--muted); }
 .ttl-foot .linkish { color: var(--muted); }
-.ttl-note { margin: 0; text-align: center; font-size: 12px; color: #a9b8b0; }
 .ttl-main .ttl-btns .ttl-imp { justify-self: center; color: #e6efe9; }
 .ttl a.btn { display: grid; place-items: center; text-decoration: none; }
 .mv-ol { margin: 0; padding-left: 1.4em; display: grid; gap: 4px; }
@@ -7499,7 +7497,7 @@ const Phrase = (() => {
     }
     const lm = last ? meta.slots[last] : null;
     return `<div class="ttl ttl-main">${titleArt()}<div class="ttl-in">
-      <div class="ttl-name"><h1>${esc(APP.name)}</h1><p>4部のクラブから始める、監督の物語</p></div>
+      <div class="ttl-name"><h1>${esc(APP.name)}</h1></div>
       <div class="ttl-btns">
         ${lm ? `<button class="btn primary block ttl-cont" data-act="t-load" data-v="${last}"><span>続きから</span><small>${esc(lm.short || lm.club)}・${esc(lm.div)}・${esc(lm.season)}</small></button>` : ''}
         <button class="btn block ${lm ? '' : 'primary'}" data-act="t-new">新しく始める</button>
@@ -7511,7 +7509,6 @@ const Phrase = (() => {
       ${T.msg ? `<div class="msg ${T.msg.ok ? 'ok' : 'ng'}">${esc(T.msg.text)}</div>` : ''}
       ${T.busy ? '<div class="msg">読み込んでいます…</div>' : ''}
       <div class="ttl-foot"><button class="linkish small" data-act="changes">ver ${APP.ver}</button><button class="linkish small" data-act="credits">クレジットとプライバシー</button></div>
-      ${GC ? '<p class="ttl-note">どこまで遊ばれたかを、匿名で数えています。設定で止められます。</p>' : ''}
     </div></div>`;
   }
   function enterGame(s, n) {
